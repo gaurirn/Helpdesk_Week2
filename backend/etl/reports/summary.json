@@ -1,0 +1,13 @@
+{
+  "total_tickets": 250,
+  "open": 62,
+  "in_progress": 51,
+  "resolved": 91,
+  "closed": 46,
+  "critical": 24,
+  "resolution_rate_pct": 54.8,
+  "avg_resolution_hours": 36.9,
+  "top_category": "Software Installation",
+  "top_department": "Sales",
+  "data_quality_ok_pct": 100.0
+}

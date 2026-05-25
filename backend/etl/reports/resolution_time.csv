@@ -1,0 +1,8 @@
+issue_category,avg_hours,min_hours,max_hours,resolved_count
+Email Access,30.5,6.0,56.0,14
+Hardware Request,45.6,1.0,72.0,17
+Laptop Issue,33.6,2.0,72.0,20
+Network Connectivity,37.9,2.0,69.0,17
+Password Reset,33.0,9.0,72.0,24
+Software Installation,34.7,6.0,70.0,22
+VPN Issue,42.4,6.0,72.0,23

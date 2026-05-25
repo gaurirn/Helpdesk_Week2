@@ -1,0 +1,13 @@
+department,ticket_count,resolved_count
+Sales,32,16
+IT,32,20
+Procurement,24,15
+Marketing,22,12
+HR,21,13
+Operations,20,13
+Design,20,9
+Legal,19,10
+Product,18,7
+Customer Support,15,9
+Engineering,14,6
+Finance,13,7

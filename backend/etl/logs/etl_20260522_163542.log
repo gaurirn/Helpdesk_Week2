@@ -1,0 +1,26 @@
+16:35:42  INFO      ============================================================
+16:35:42  INFO        HELPDESK ETL PIPELINE — START
+16:35:42  INFO      ============================================================
+16:35:42  INFO      
+[STEP 1/3] EXTRACT
+16:35:44  INFO      [EXTRACT] Loaded 250 rows from tickets_raw.csv
+16:35:44  INFO      [EXTRACT] Columns: ['ticket_number', 'employee_name', 'department', 'issue_category', 'description', 'priority', 'status', 'resolution_notes', 'created_at', 'resolved_at']
+16:35:44  INFO      
+[STEP 2/3] TRANSFORM
+16:35:44  INFO      [TRANSFORM] Starting with 250 rows
+16:35:44  INFO      [TRANSFORM] After dedup: 250 rows (removed 0)
+16:35:44  INFO      [TRANSFORM] Done. Final shape: (250, 17)
+16:35:44  INFO      
+[STEP 3/3] LOAD  (seed_db=True)
+16:35:45  INFO      [LOAD] Seeded 250 tickets into helpdesk.db
+16:35:45  INFO      
+============================================================
+16:35:45  INFO        PIPELINE COMPLETE
+16:35:45  INFO        Total time : 2.33s
+16:35:45  INFO        Total rows : 250
+16:35:45  INFO        Open       : 62
+16:35:45  INFO        Resolved   : 91
+16:35:45  INFO        Closed     : 46
+16:35:45  INFO        Avg resolve: 36.9h
+16:35:45  INFO        Quality OK : 100.0%
+16:35:45  INFO      ============================================================
